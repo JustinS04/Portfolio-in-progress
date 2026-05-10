@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin | Portfolio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="data-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Justin.</a>
+            <div class="nav-links">
+                <a href="#work">Work</a>
+                <a href="#life">Life</a>
+                <a href="mailto:hello@example.com" class="nav-cta">Say Hello</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="location-tag">Based in Warwick, UK</p>
+                <h1>Hello there! I'm <span class="italic text-terracotta">Justin.</span></h1>
+                <p class="bio-text">
+                    A CS + Finance student exploring the space in <br>
+                    <span id="dynamic-text" class="highlight">tech, business, and people.</span>
+                </p>
+                <p class="philosophy">
+                    "I believe communication isn't just conversation—it's about creating trust and solving real
+                    problems."
+                </p>
+                <div class="hero-links">
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">GitHub</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="polaroid-wrapper">
+                    <div class="image-card">
+                        <div class="snow-container"></div>
+                        <div class="placeholder-img">Your Photo</div>
+                        <div class="caption">Snowboarding '24 🏂</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ELEGANT MARQUEE -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span>Python ✦ Looker Studio ✦ Options Pricing ✦ KoboToolbox ✦ Strategy Consulting ✦ Data Analytics ✦
+                    React ✦ Financial Modeling ✦ </span>
+                <span>Python ✦ Looker Studio ✦ Options Pricing ✦ KoboToolbox ✦ Strategy Consulting ✦ Data Analytics ✦
+                    React ✦ Financial Modeling ✦ </span>
+            </div>
+        </div>
+
+        <!-- WORK SECTION -->
+        <section class="work-section" id="work">
+            <h2 class="section-title">Work & Impact</h2>
+            <div class="project-grid">
+                <div class="project-card sage-bg" onclick="openModal('ant')">
+                    <span class="role">Product Management</span>
+                    <h3>Ant International</h3>
+                    <p>Building cross-border payment solutions and exploring global strategy.</p>
+                    <span class="read-more">Read Story →</span>
+                </div>
+                <div class="project-card terracotta-bg" onclick="openModal('angola')">
+                    <span class="role">Data Science</span>
+                    <h3>Angola Hunger Relief</h3>
+                    <p>Implementing data systems to manage humanitarian impact at scale.</p>
+                    <span class="read-more">Read Story →</span>
+                </div>
+                <div class="project-card mustard-bg" onclick="openModal('juris')">
+                    <span class="role">Business Analyst</span>
+                    <h3>JurisTech</h3>
+                    <p>Learning the art of closing deals and creating software that matters.</p>
+                    <span class="read-more">Read Story →</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIFE SECTION -->
+        <section class="life-section" id="life">
+            <h2 class="section-title">Beyond the Code</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card">🎭 Acting</div>
+                <div class="hobby-card">🏂 Snowboarding</div>
+                <div class="hobby-card">🎤 Singing</div>
+                <div class="hobby-card">✈️ Travelling</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PROJECT MODAL (The "New Page" content) -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Content injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p class="footer-note">If you enjoy deep conversations, let's connect.</p>
+        <div class="footer-links">
+            <a href="#">LinkedIn</a> &bull; <a href="#">GitHub</a> &bull; <a href="#">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
