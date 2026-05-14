@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Justin | Portfolio</title>
+    <title>Justin Seh G-Ern | Portfolio</title>
     <link
         href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet">
@@ -19,106 +19,148 @@
         <div class="nav-container">
             <a href="#" class="logo">Justin.</a>
             <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#narrative">Story</a>
                 <a href="#work">Work</a>
-                <a href="#life">Life</a>
-                <a href="mailto:hello@example.com" class="nav-cta">Say Hello</a>
+                <a href="#bets">Bets</a>
+                <a href="#hello" class="nav-cta">Say Hello</a>
             </div>
         </div>
     </nav>
 
     <main>
-        <!-- HERO SECTION -->
-        <section class="hero">
-            <div class="hero-content">
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="hero-content hero-content--full">
                 <p class="location-tag">Based in Warwick, UK</p>
-                <h1>Hello there! I'm <span class="italic text-terracotta">Justin.</span></h1>
-                <p class="bio-text">
-                    A CS + Finance student exploring the space in <br>
-                    <span id="dynamic-text" class="highlight">tech, business, and people.</span>
-                </p>
-                <p class="philosophy">
-                    "I believe communication isn't just conversation—it's about creating trust and solving real
-                    problems."
+                <h1><span class="italic text-terracotta">Justin</span> Seh G-Ern</h1>
+                <p class="hero-lead">
+                    I bridge the gap between complex technology and strategic business growth. I am a builder, a
+                    product strategist, and a tech consultant who thrives at the intersection of computer science and
+                    finance. I decode complex systems into actionable, human-centric solutions.
                 </p>
                 <div class="hero-links">
-                    <a href="#" class="social-link">LinkedIn</a>
-                    <a href="#" class="social-link">GitHub</a>
+                    <a href="https://linkedin.com/in/justingern" class="social-link" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
+        </section>
 
-            <div class="hero-image">
-                <div class="polaroid-wrapper">
-                    <div class="image-card">
-                        <div class="snow-container"></div>
-                        <div class="placeholder-img">Your Photo</div>
-                        <div class="caption">Snowboarding '24 🏂</div>
+        <!-- A BIT ABOUT YOU -->
+        <section class="about-section" id="about">
+            <div class="about-inner">
+                <div class="about-photo">
+                    <div class="polaroid-wrapper">
+                        <div class="image-card">
+                            <div class="snow-container"></div>
+                            <div class="placeholder-img">Your Photo</div>
+                            <div class="caption">Tromsø, Norway — under the Northern Lights 🏂</div>
+                        </div>
                     </div>
                 </div>
+                <div class="about-copy">
+                    <h2 class="section-heading">A bit about me</h2>
+                    <p>
+                        When I’m not deep in SQL queries or financial models, you’ll likely find me strapped to a
+                        snowboard. Recently, I’ve been chasing powder and testing my edges under the Northern Lights in
+                        Tromsø, Norway. I believe the best things come from taking calculated leaps—like building the
+                        Monash Consulting Society from absolute zero to a 300+ member organization.
+                    </p>
+                    <p>
+                        Whether it’s playing a Trinity Grade 6 piece on the piano, spiking a volleyball, or wandering
+                        through a new city, I’m always looking for the next challenge to throw myself into.
+                    </p>
+                </div>
             </div>
         </section>
 
-        <!-- ELEGANT MARQUEE -->
-        <div class="marquee-container">
-            <div class="marquee-content">
-                <span>Python ✦ Looker Studio ✦ Options Pricing ✦ KoboToolbox ✦ Strategy Consulting ✦ Data Analytics ✦
-                    React ✦ Financial Modeling ✦ </span>
-                <span>Python ✦ Looker Studio ✦ Options Pricing ✦ KoboToolbox ✦ Strategy Consulting ✦ Data Analytics ✦
-                    React ✦ Financial Modeling ✦ </span>
+        <!-- NARRATIVE THREAD -->
+        <section class="narrative-section" id="narrative">
+            <div class="narrative-inner">
+                <h2 class="section-heading section-heading--center">The narrative thread</h2>
+                <p class="narrative-prose">
+                    My journey didn't start in a server room; it started on the ground in sales, where I learned that
+                    the foundation of any success is deeply understanding what people need. That obsession with
+                    user-centric problem solving naturally pulled me into technology and business analysis, translating
+                    complex stakeholder friction into clean software requirements. That evolved into shaping product
+                    strategy for global payment ecosystems. Sales taught me to listen, tech gave me the tools to build,
+                    and product strategy taught me how to scale.
+                </p>
             </div>
-        </div>
+        </section>
 
-        <!-- WORK SECTION -->
+        <!-- THE WORK -->
         <section class="work-section" id="work">
-            <h2 class="section-title">Work & Impact</h2>
+            <h2 class="section-title">The work</h2>
+            <p class="work-intro">Case studies—impact and outcomes, not job entries.</p>
             <div class="project-grid">
                 <div class="project-card sage-bg" onclick="openModal('ant')">
-                    <span class="role">Product Management</span>
-                    <h3>Ant International</h3>
-                    <p>Building cross-border payment solutions and exploring global strategy.</p>
-                    <span class="read-more">Read Story →</span>
+                    <span class="role">Product &amp; payments</span>
+                    <h3>Designing global payment ecosystems</h3>
+                    <p class="project-card__org">Ant International</p>
+                    <p>Omnichannel payment integrations and regional expansion strategy across Southeast Asia and
+                        beyond.</p>
+                    <span class="read-more">Read the story →</span>
                 </div>
                 <div class="project-card terracotta-bg" onclick="openModal('angola')">
-                    <span class="role">Data Science</span>
-                    <h3>Angola Hunger Relief</h3>
-                    <p>Implementing data systems to manage humanitarian impact at scale.</p>
-                    <span class="read-more">Read Story →</span>
+                    <span class="role">Data transformation</span>
+                    <h3>Driving data transformation for impact</h3>
+                    <p class="project-card__org">Angola Hunger Relief · 180DC</p>
+                    <p>End-to-end data strategy and Google Workspace workflows for humanitarian reporting.</p>
+                    <span class="read-more">Read the story →</span>
                 </div>
-                <div class="project-card mustard-bg" onclick="openModal('juris')">
-                    <span class="role">Business Analyst</span>
-                    <h3>JurisTech</h3>
-                    <p>Learning the art of closing deals and creating software that matters.</p>
-                    <span class="read-more">Read Story →</span>
+                <div class="project-card mustard-bg" onclick="openModal('mcs')">
+                    <span class="role">Community building</span>
+                    <h3>Scaling community from zero to 300+</h3>
+                    <p class="project-card__org">Monash Consulting Society</p>
+                    <p>Founded the society, secured funding, and launched pro bono consulting with firm partners.</p>
+                    <span class="read-more">Read the story →</span>
+                </div>
+                <div class="project-card sage-bg project-card--alt" onclick="openModal('juris')">
+                    <span class="role">Product ownership</span>
+                    <h3>Empowering FinTech solutions</h3>
+                    <p class="project-card__org">JurisTech</p>
+                    <p>Feature delivery as product owner: requirements, user stories, and SQL validation.</p>
+                    <span class="read-more">Read the story →</span>
                 </div>
             </div>
         </section>
 
-        <!-- LIFE SECTION -->
-        <section class="life-section" id="life">
-            <h2 class="section-title">Beyond the Code</h2>
-            <div class="hobbies-grid">
-                <div class="hobby-card">🎭 Acting</div>
-                <div class="hobby-card">🏂 Snowboarding</div>
-                <div class="hobby-card">🎤 Singing</div>
-                <div class="hobby-card">✈️ Travelling</div>
+        <!-- THE BETS -->
+        <section class="bets-section" id="bets">
+            <div class="bets-inner">
+                <h2 class="section-heading">The bets</h2>
+                <p class="bets-prose">
+                    I'm betting on the fusion of robust data architecture and intuitive product design. The future
+                    belongs to those who can speak the languages of both the engineer and the executive. My focus
+                    moving forward is on technology consulting and quantitative product strategy—building systems that
+                    are not just functionally superior, but strategically transformative.
+                </p>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" id="hello">
+            <h2 class="cta-title">Say hello</h2>
+            <p class="cta-lead">Let's build something great together.</p>
+            <div class="cta-links">
+                <a href="mailto:justingern04@gmail.com" class="cta-link">justingern04@gmail.com</a>
+                <span class="cta-sep">·</span>
+                <a href="https://linkedin.com/in/justingern" class="cta-link" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
             </div>
         </section>
     </main>
 
-    <!-- PROJECT MODAL (The "New Page" content) -->
     <div id="project-modal" class="modal">
         <div class="modal-content">
             <span class="close-modal" onclick="closeModal()">&times;</span>
-            <div id="modal-body">
-                <!-- Content injected via JavaScript -->
-            </div>
+            <div id="modal-body"></div>
         </div>
     </div>
 
     <footer class="footer">
-        <p class="footer-note">If you enjoy deep conversations, let's connect.</p>
-        <div class="footer-links">
-            <a href="#">LinkedIn</a> &bull; <a href="#">GitHub</a> &bull; <a href="#">Email</a>
-        </div>
+        <p class="footer-note">Justin Seh G-Ern · Portfolio</p>
     </footer>
 
     <script src="script.js"></script>
