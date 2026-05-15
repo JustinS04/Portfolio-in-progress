@@ -42,12 +42,20 @@ export default function Home() {
             </p>
             <div className="hero-links">
               <a
-                href="https://linkedin.com/in/justingern"
+                href="https://www.linkedin.com/in/justingern/"
                 className="social-link"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 LinkedIn
+              </a>
+              <a
+                href="https://www.instagram.com/just04_/"
+                className="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
               </a>
             </div>
           </div>
@@ -168,12 +176,21 @@ export default function Home() {
             </a>
             <span className="cta-sep">·</span>
             <a
-              href="https://linkedin.com/in/justingern"
+              href="https://www.linkedin.com/in/justingern/"
               className="cta-link"
               target="_blank"
               rel="noopener noreferrer"
             >
               LinkedIn
+            </a>
+            <span className="cta-sep">·</span>
+            <a
+              href="https://www.instagram.com/just04_/"
+              className="cta-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram
             </a>
           </div>
         </section>
