@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import PolaroidCard from '../components/PolaroidCard';
 import ProjectModal from '../components/ProjectModal';
+import { RESUME_FILENAME, RESUME_PDF } from '../constants/assets';
 
 const PATH_TO_SECTION = {
   '/': 'top',
@@ -40,6 +41,18 @@ export default function Home() {
               strategist, and a tech consultant who thrives at the intersection of computer science and finance. I
               decode complex systems into actionable, human-centric solutions.
             </p>
+            <div className="hero-actions">
+              <Link to="/work" className="hero-cta hero-cta--primary">
+                View my work
+              </Link>
+              <a
+                href={RESUME_PDF}
+                className="hero-cta hero-cta--secondary"
+                download={RESUME_FILENAME}
+              >
+                Download résumé
+              </a>
+            </div>
             <div className="hero-links">
               <a
                 href="https://www.linkedin.com/in/justingern/"
@@ -191,6 +204,10 @@ export default function Home() {
               rel="noopener noreferrer"
             >
               Instagram
+            </a>
+            <span className="cta-sep">·</span>
+            <a href={RESUME_PDF} className="cta-link" download={RESUME_FILENAME}>
+              Résumé
             </a>
           </div>
         </section>

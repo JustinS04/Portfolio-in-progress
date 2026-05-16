@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { PROFILE_IMAGE } from '../constants/assets';
 
 export default function PolaroidCard() {
   const snowContainerRef = useRef(null);
@@ -36,8 +37,15 @@ export default function PolaroidCard() {
     <div className="polaroid-wrapper">
       <div className="image-card">
         <div ref={snowContainerRef} className="snow-container" />
-        <div className="placeholder-img">Your Photo</div>
-        <div className="caption">Tromsø, Norway — under the Northern Lights 🏂</div>
+        <img
+          src={PROFILE_IMAGE}
+          alt="Justin Seh G-Ern"
+          className="profile-img"
+          width={260}
+          height={320}
+          loading="lazy"
+        />
+        <div className="caption">Warwick, UK</div>
       </div>
     </div>
   );
